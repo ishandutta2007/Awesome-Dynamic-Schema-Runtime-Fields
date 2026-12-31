@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Dynamic Schema and Runtime Fields Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#131c38"/>
+      <stop offset="100%" stop-color="#1c123a"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Orbs -->
+  <circle cx="220" cy="90" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;260;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;120;90" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="230" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;940;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="230;190;230" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Schema Flow Nodes (Right Side Background) -->
+  <g opacity="0.85">
+    <path d="M 850 110 C 910 110, 910 160, 970 160" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 4">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 850 210 C 910 210, 910 160, 970 160" fill="none" stroke="#a855f7" stroke-width="2" stroke-dasharray="6 4">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="2s" repeatCount="indefinite"/>
+    </path>
+
+    <g>
+      <rect x="740" y="88" width="110" height="44" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+      <text x="795" y="115" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle">{ JSON }</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4s" repeatCount="indefinite"/>
+    </g>
+
+    <g>
+      <rect x="740" y="188" width="110" height="44" rx="8" fill="#0f172a" stroke="#a855f7" stroke-width="1.5"/>
+      <text x="795" y="215" fill="#d8b4fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle">VARIANT</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,4; 0,0" dur="4.5s" repeatCount="indefinite"/>
+    </g>
+
+    <g>
+      <rect x="970" y="135" width="150" height="50" rx="10" fill="#1e293b" stroke="#22d3ee" stroke-width="2"/>
+      <text x="1045" y="165" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Runtime Fields</text>
+    </g>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Highest Paint Order) -->
+  <g>
+    <text x="64" y="128" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.5">
+      Awesome Dynamic Schema
+    </text>
+    <text x="64" y="176" fill="#38bdf8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.5">
+      &amp; Runtime Fields
+    </text>
+    <text x="64" y="218" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" font-weight="400">
+      Schema-on-Read, Computed Virtual Fields, JSON/VARIANT &amp; Schema Evolution
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(64, 244)">
+      <rect x="0" y="0" width="142" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+      <text x="71" y="20" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Schema-on-Read</text>
+
+      <rect x="156" y="0" width="142" height="30" rx="15" fill="#1e293b" stroke="#a855f7" stroke-width="1"/>
+      <text x="227" y="20" fill="#f3e8ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Virtual Columns</text>
+
+      <rect x="312" y="0" width="150" height="30" rx="15" fill="#1e293b" stroke="#22d3ee" stroke-width="1"/>
+      <text x="387" y="20" fill="#cffafe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600" text-anchor="middle">SaaS &amp; Open Source</text>
+    </g>
+  </g>
+</svg>

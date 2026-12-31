@@ -1,3 +1,5 @@
+![Awesome Dynamic Schema & Runtime Fields Banner](assets/banner.svg)
+
 # Awesome Dynamic Schema & Runtime Fields
 
 ## Top Dynamic Schema-on-Read, Computed Fields & Semi-Structured Data Ecosystem
