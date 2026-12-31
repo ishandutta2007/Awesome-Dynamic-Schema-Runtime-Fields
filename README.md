@@ -1,18 +1,14 @@
-# Awesome-Dynamic-Schema-Runtime-Fields
+# Awesome Dynamic Schema & Runtime Fields
 
-## Top Dynamic Schema & Runtime Fields Ecosystem
+## Top Dynamic Schema-on-Read, Computed Fields & Semi-Structured Data Ecosystem
 
+**Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
 
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Schema-on-Read, Computed Virtual Fields, Dynamic Mapping, Schema Evolution & Flexible Document/JSON Engines*  
+*Focused on Schema-on-Read, Computed Virtual Fields, Dynamic Mapping, Schema Evolution, JSON/VARIANT Engines & Flexible Document Databases*  
 
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Dynamic Schema & Runtime Fields**. These tools evaluate fields dynamically at query time, infer and evolve schemas automatically on ingestion, support semi-structured JSON/Variant columns, and expose virtual/computed attributes without requiring rigid upfront schema migrations or costly reindexing.
+This repository tracks the leading **SaaS platforms** and **open-source projects** for **Dynamic Schema & Runtime Fields**. These data engineering, search, and backend tools evaluate fields dynamically at query time, infer and evolve schemas automatically on ingestion, support semi-structured `JSON`/`VARIANT` columns, and expose virtual/computed attributes without rigid upfront schema migrations or costly reindexing.
 
 
 
