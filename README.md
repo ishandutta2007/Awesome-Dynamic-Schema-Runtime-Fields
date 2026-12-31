@@ -176,6 +176,8 @@ Star the repo if you find it useful!
 
 - Uncontrolled dynamic field mapping ("mapping explosion") in search engines can exhaust cluster memory; always configure field limits, dynamic templates, and schema governance policies.
 
+## 📈 Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Dynamic-Schema-Runtime-Fields&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Dynamic-Schema-Runtime-Fields&type=date&legend=top-left)
 
 ---
