@@ -26,7 +26,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -38,11 +38,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global market for dynamic schema, semi-structured data, and schema-on-read analytics platforms is estimated at **$45B+ annually** (spanning cloud data warehouses, document databases, observability pipelines, and composable CMSs). The sector is **moderately fragmented**: hyperscale cloud data platforms (Google BigQuery, Databricks, Snowflake) capture the majority of enterprise analytics spend, while specialized open-source and SaaS engines compete vigorously across search, observability, and developer-facing APIs.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -59,7 +59,7 @@ The global market for dynamic schema, semi-structured data, and schema-on-read a
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Supabase](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Open-source Postgres developer platform with dynamic REST/GraphQL APIs, JSONB support, and real-time schema reflection.
@@ -130,7 +130,7 @@ The global market for dynamic schema, semi-structured data, and schema-on-read a
 - **[JSONata](https://github.com/jsonata-js/jsonata)** [![GitHub stars](https://img.shields.io/github/stars/jsonata-js/jsonata?style=social&color=white)](https://github.com/jsonata-js/jsonata/stargazers)  
   Lightweight open-source query and transformation language for JSON data enabling declarative runtime field extraction and computation across APIs and streams.
 
-### Additional Strong Open-Source Options
+### ✨ Additional Strong Open-Source Options
 
 - **[Apache Avro](https://github.com/apache/avro)** [![GitHub stars](https://img.shields.io/github/stars/apache/avro?style=social&color=white)](https://github.com/apache/avro/stargazers) for open-source schema evolution contracts with forward and backward compatibility rules.
 - **[Gel (formerly EdgeDB)](https://github.com/geldata/gel)** [![GitHub stars](https://img.shields.io/github/stars/geldata/gel?style=social&color=white)](https://github.com/geldata/gel/stargazers) for next-generation open-source graph-relational database featuring declarative schema migrations and computed properties.
@@ -142,7 +142,7 @@ The global market for dynamic schema, semi-structured data, and schema-on-read a
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -160,7 +160,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
