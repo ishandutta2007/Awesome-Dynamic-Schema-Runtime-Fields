@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Elastic Runtime Fields (Elastic Cloud)](https://elastic.co)**  
-
-  Schema-on-read capability in Elasticsearch and Kibana allowing users to define computed fields via Painless scripts that are evaluated dynamically at query time without reindexing.
-
-
-
-- **[Snowflake (VARIANT & Dynamic Tables)](https://snowflake.com)**  
-
-  Cloud data platform featuring native `VARIANT` semi-structured data types, automatic schema inference, and virtual computed columns over JSON, Parquet, and Avro.
-
-
-
-- **[Databricks (Delta Lake Schema Evolution & Variant)](https://databricks.com)**  
-
-  Data intelligence platform supporting automatic schema evolution, rescued data columns, and high-performance semi-structured `VARIANT` types in Delta Lake and Iceberg.
-
-
-
-- **[Google BigQuery (JSON & Schema Auto-Detection)](https://google.com)**  
-
-  Serverless cloud data warehouse offering native `JSON` data types, automatic schema inference on load, and flexible schema-on-read querying over external data lakes.
-
-
-
-- **[Cribl Stream / Cribl Lake](https://cribl.io)**  
-
-  Observability pipeline and data lake enabling real-time schema shaping, dynamic field extraction, and schema-agnostic replay over raw telemetry data.
-
-
-
-- **[ChaosSearch](https://chaossearch.io)**  
-
-  Cloud data lake engine that automatically discovers, indexes, and projects dynamic relational and search schemas directly onto raw JSON/log files in object storage.
-
-
-
-- **[MongoDB Atlas](https://mongodb.com)**  
-
-  Managed document database built around a polymorphic, dynamic BSON schema model with dynamic field indexing (wildcard indexes) and computed aggregation views.
-
-
-
-- **[Airtable](https://airtable.com)**  
-
-  Cloud collaborative database and low-code platform allowing users to dynamically add formula fields, rollups, lookups, and schema views on the fly.
-
-
-
-- **[Hasura Cloud](https://hasura.io)**  
-
-  Instant GraphQL and REST API engine featuring remote schemas, computed fields, and dynamic permission-driven data models over relational and document databases.
-
-
-
-- **[Contentful](https://contentful.com)**  
-
-  API-first composable content platform enabling dynamic content modeling, custom JSON fields, and live GraphQL/REST schema introspection.
+| Platform | Description | Starting Price | Free Tier / Trial Limit |
+| :--- | :--- | :--- | :--- |
+| **[Elastic Runtime Fields (Elastic Cloud)](https://elastic.co)** | Schema-on-read capability in Elasticsearch and Kibana allowing users to define computed fields via Painless scripts that are evaluated dynamically at query time without reindexing. | `$95/mo` (Standard) | 14-day free trial, full Elastic Cloud features, no CC required |
+| **[Snowflake (VARIANT & Dynamic Tables)](https://snowflake.com)** | Cloud data platform featuring native `VARIANT` semi-structured data types, automatic schema inference, and virtual computed columns over JSON, Parquet, and Avro. | `$2.00/credit` (~`$40/mo` min) | 30-day free trial with `$400` in credits, no CC required |
+| **[Databricks (Delta Lake Schema Evolution & Variant)](https://databricks.com)** | Data intelligence platform supporting automatic schema evolution, rescued data columns, and high-performance semi-structured `VARIANT` types in Delta Lake and Iceberg. | `$0.07/DBU` (~`$99/mo` est.) | 14-day free trial (or Community Edition with 15GB cluster) |
+| **[Google BigQuery (JSON & Schema Auto-Detection)](https://cloud.google.com/bigquery)** | Serverless cloud data warehouse offering native `JSON` data types, automatic schema inference on load, and flexible schema-on-read querying over external data lakes. | `$6.25/TB` queried | Free tier: 1 TB queries/mo & 10 GB storage/mo forever |
+| **[Cribl Stream / Cribl Lake](https://cribl.io)** | Observability pipeline and data lake enabling real-time schema shaping, dynamic field extraction, and schema-agnostic replay over raw telemetry data. | `$1,000/mo` (Standard) | Free forever up to 1 TB/day ingest (Cloud, single worker group) |
+| **[ChaosSearch](https://chaossearch.io)** | Cloud data lake engine that automatically discovers, indexes, and projects dynamic relational and search schemas directly onto raw JSON/log files in object storage. | `$1,500/mo` (est. entry) | 14-day free trial / guided POC on your own S3/GCS bucket |
+| **[MongoDB Atlas](https://mongodb.com)** | Managed document database built around a polymorphic, dynamic BSON schema model with dynamic field indexing (wildcard indexes) and computed aggregation views. | `$9/mo` (Shared) / `$57/mo` (Dedicated) | Free forever M0 cluster (512 MB storage, shared RAM) |
+| **[Airtable](https://airtable.com)** | Cloud collaborative database and low-code platform allowing users to dynamically add formula fields, rollups, lookups, and schema views on the fly. | `$20/seat/mo` (Team) | Free forever: up to 5 editors, 1,000 records/base, 1 GB attachments |
+| **[Hasura Cloud](https://hasura.io)** | Instant GraphQL and REST API engine featuring remote schemas, computed fields, and dynamic permission-driven data models over relational and document databases. | `$99/mo` (Standard) | Free forever: 1 GB/mo data pass-through, 60 req/min |
+| **[Contentful](https://contentful.com)** | API-first composable content platform enabling dynamic content modeling, custom JSON fields, and live GraphQL/REST schema introspection. | `$300/mo` (Basic) | Free forever: up to 5 users, 25,000 records, 1 space |
 
 
 
