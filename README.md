@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global market for dynamic schema, semi-structured data, and schema-on-read analytics platforms is estimated at **$45B+ annually** (spanning cloud data warehouses, document databases, observability pipelines, and composable CMSs). The sector is **moderately fragmented**: hyperscale cloud data platforms (Google BigQuery, Databricks, Snowflake) capture the majority of enterprise analytics spend, while specialized open-source and SaaS engines compete vigorously across search, observability, and developer-facing APIs.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
