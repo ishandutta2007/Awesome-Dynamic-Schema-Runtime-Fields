@@ -67,79 +67,79 @@ The global market for dynamic schema, semi-structured data, and schema-on-read a
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Supabase](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
+- **[Supabase](https://github.com/supabase/supabase)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Open-source Postgres developer platform with dynamic REST/GraphQL APIs, JSONB support, and real-time schema reflection.
 
-- **[Strapi](https://github.com/strapi/strapi)** [![GitHub stars](https://img.shields.io/github/stars/strapi/strapi?style=social&color=white)](https://github.com/strapi/strapi/stargazers)  
+- **[Strapi](https://github.com/strapi/strapi)** [![GitHub_Stars](https://img.shields.io/github/stars/strapi/strapi?style=social&color=white)](https://github.com/strapi/strapi/stargazers)  
   Leading open-source headless CMS providing a visual Content-Type Builder for dynamically defining schemas, dynamic zones, and customizable REST/GraphQL endpoints.
 
-- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Airtable alternative that transforms any relational database into a dynamic smart spreadsheet with runtime formula columns, rollups, and lookups.
 
-- **[Meilisearch](https://github.com/meilisearch/meilisearch)** [![GitHub stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
+- **[Meilisearch](https://github.com/meilisearch/meilisearch)** [![GitHub_Stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
   Open-source, lightning-fast search engine with schemaless JSON document ingestion and automatic dynamic field indexing.
 
-- **[Apache Spark (Schema Inference & Rescued Data)](https://github.com/apache/spark)** [![GitHub stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers)  
+- **[Apache Spark (Schema Inference & Rescued Data)](https://github.com/apache/spark)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers)  
   Unified open-source analytics engine featuring dynamic schema inference, `from_json` runtime parsing, and schema merging across distributed datasets.
 
-- **[ClickHouse (JSON Type, Materialized & Alias Columns)](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse (JSON Type, Materialized & Alias Columns)](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   High-performance open-source columnar database offering a dynamic columnar `JSON` data type alongside `ALIAS` (query-time runtime) and `MATERIALIZED` virtual columns.
 
-- **[Hasura GraphQL Engine (OSS)](https://github.com/hasura/graphql-engine)** [![GitHub stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
+- **[Hasura GraphQL Engine (OSS)](https://github.com/hasura/graphql-engine)** [![GitHub_Stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
   Open-source instant GraphQL API server supporting SQL-backed computed fields, dynamic schema stitching, and real-time schema reflection.
 
-- **[jq](https://github.com/jqlang/jq)** [![GitHub stars](https://img.shields.io/github/stars/jqlang/jq?style=social&color=white)](https://github.com/jqlang/jq/stargazers)  
+- **[jq](https://github.com/jqlang/jq)** [![GitHub_Stars](https://img.shields.io/github/stars/jqlang/jq?style=social&color=white)](https://github.com/jqlang/jq/stargazers)  
   Ubiquitous command-line and pipeline JSON processor for runtime querying, slicing, and dynamic field computation.
 
-- **[Directus](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   Open-source headless CMS and backend data platform that dynamically mirrors any SQL database schema into instant REST/GraphQL APIs and no-code data studio views.
 
-- **[SurrealDB](https://github.com/surrealdb/surrealdb)** [![GitHub stars](https://img.shields.io/github/stars/surrealdb/surrealdb?style=social&color=white)](https://github.com/surrealdb/surrealdb/stargazers)  
+- **[SurrealDB](https://github.com/surrealdb/surrealdb)** [![GitHub_Stars](https://img.shields.io/github/stars/surrealdb/surrealdb?style=social&color=white)](https://github.com/surrealdb/surrealdb/stargazers)  
   Multi-model open-source database combining schemafull, schemaless, and hybrid graph-document fields with computed futures.
 
-- **[MongoDB Community Server](https://github.com/mongodb/mongo)** [![GitHub stars](https://img.shields.io/github/stars/mongodb/mongo?style=social&color=white)](https://github.com/mongodb/mongo/stargazers)  
+- **[MongoDB Community Server](https://github.com/mongodb/mongo)** [![GitHub_Stars](https://img.shields.io/github/stars/mongodb/mongo?style=social&color=white)](https://github.com/mongodb/mongo/stargazers)  
   Leading open-source document database natively supporting flexible, polymorphic schemas, wildcard indexes on dynamic keys, and runtime `$addFields` projections.
 
-- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   In-process open-source analytical SQL engine featuring automatic schema inference over messy JSON/CSV/Parquet files, `UNION_BY_NAME` schema evolution, and generated columns.
 
-- **[Typesense](https://github.com/typesense/typesense)** [![GitHub stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
+- **[Typesense](https://github.com/typesense/typesense)** [![GitHub_Stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
   Open-source typo-tolerant search engine supporting dynamic `auto` schema fields and schemaless JSON object indexing.
 
-- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   High-performance open-source observability pipeline written in Rust using Vector Remap Language (VRL) to dynamically parse, enrich, and reshape unstructured logs at runtime.
 
-- **[PostgreSQL (JSONB & Generated Columns)](https://github.com/postgres/postgres)** [![GitHub stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
+- **[PostgreSQL (JSONB & Generated Columns)](https://github.com/postgres/postgres)** [![GitHub_Stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
   Advanced open-source relational database combining strict ACID tables with binary `JSONB` dynamic documents, GIN indexing, and virtual/stored generated columns.
 
-- **[Apache Doris](https://github.com/apache/doris)** [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
+- **[Apache Doris](https://github.com/apache/doris)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
   Modern open-source MPP analytical database featuring a native `VARIANT` dynamic semi-structured data type that automatically extracts subcolumns into columnar storage.
 
-- **[OpenSearch (Derived Fields & Dynamic Mapping)](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch (Derived Fields & Dynamic Mapping)](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   Open-source distributed search engine supporting query-time derived fields, dynamic field mapping templates, and runtime script fields without reindexing.
 
-- **[StarRocks](https://github.com/StarRocks/starrocks)** [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
+- **[StarRocks](https://github.com/StarRocks/starrocks)** [![GitHub_Stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
   High-performance open-source analytical database supporting semi-structured `JSON` querying, generated columns, and dynamic schema changes without table locks.
 
-- **[Delta Lake](https://github.com/delta-io/delta)** [![GitHub stars](https://img.shields.io/github/stars/delta-io/delta?style=social&color=white)](https://github.com/delta-io/delta/stargazers)  
+- **[Delta Lake](https://github.com/delta-io/delta)** [![GitHub_Stars](https://img.shields.io/github/stars/delta-io/delta?style=social&color=white)](https://github.com/delta-io/delta/stargazers)  
   Open-source storage layer offering automatic schema enforcement and `mergeSchema` evolution for evolving semi-structured streaming and batch pipelines.
 
-- **[Apache Iceberg](https://github.com/apache/iceberg)** [![GitHub stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
+- **[Apache Iceberg](https://github.com/apache/iceberg)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
   Open-source lakehouse table format supporting full, safe in-place schema evolution (add, drop, rename, reorder, widen columns) without rewriting underlying data files.
 
-- **[dlt (data load tool)](https://github.com/dlt-hub/dlt)** [![GitHub stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
+- **[dlt (data load tool)](https://github.com/dlt-hub/dlt)** [![GitHub_Stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
   Open-source Python library that automatically infers schemas from nested, dynamic JSON APIs, normalizes structures, and evolves destination tables seamlessly.
 
-- **[Baserow](https://github.com/bram2w/baserow)** [![GitHub stars](https://img.shields.io/github/stars/bram2w/baserow?style=social&color=white)](https://github.com/bram2w/baserow/stargazers)  
+- **[Baserow](https://github.com/bram2w/baserow)** [![GitHub_Stars](https://img.shields.io/github/stars/bram2w/baserow?style=social&color=white)](https://github.com/bram2w/baserow/stargazers)  
   Open-source no-code database and Airtable alternative enabling users to create tables, dynamic formula fields, and API-accessible schemas in real time.
 
-- **[JSONata](https://github.com/jsonata-js/jsonata)** [![GitHub stars](https://img.shields.io/github/stars/jsonata-js/jsonata?style=social&color=white)](https://github.com/jsonata-js/jsonata/stargazers)  
+- **[JSONata](https://github.com/jsonata-js/jsonata)** [![GitHub_Stars](https://img.shields.io/github/stars/jsonata-js/jsonata?style=social&color=white)](https://github.com/jsonata-js/jsonata/stargazers)  
   Lightweight open-source query and transformation language for JSON data enabling declarative runtime field extraction and computation across APIs and streams.
 
 ### ✨ Additional Strong Open-Source Options
 
-- **[Apache Avro](https://github.com/apache/avro)** [![GitHub stars](https://img.shields.io/github/stars/apache/avro?style=social&color=white)](https://github.com/apache/avro/stargazers) for open-source schema evolution contracts with forward and backward compatibility rules.
-- **[Gel (formerly EdgeDB)](https://github.com/geldata/gel)** [![GitHub stars](https://img.shields.io/github/stars/geldata/gel?style=social&color=white)](https://github.com/geldata/gel/stargazers) for next-generation open-source graph-relational database featuring declarative schema migrations and computed properties.
+- **[Apache Avro](https://github.com/apache/avro)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/avro?style=social&color=white)](https://github.com/apache/avro/stargazers) for open-source schema evolution contracts with forward and backward compatibility rules.
+- **[Gel (formerly EdgeDB)](https://github.com/geldata/gel)** [![GitHub_Stars](https://img.shields.io/github/stars/geldata/gel?style=social&color=white)](https://github.com/geldata/gel/stargazers) for next-generation open-source graph-relational database featuring declarative schema migrations and computed properties.
 - Many community **Elasticsearch Painless runtime field scripts** and **PostgreSQL JSONB functional index templates**.
 
 
